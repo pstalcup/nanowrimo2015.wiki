@@ -3,6 +3,7 @@ This wiki is a place for collecting information about the book that I intend to 
 
 #General Information
 * [[Magic System]]
+* [[Politics]]
 * [[Geography]]
 * [[History]]
 
