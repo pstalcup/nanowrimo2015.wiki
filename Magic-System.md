@@ -25,10 +25,14 @@ Inks are created by blending some blood from the magic user and iron based inks 
 
 Ink can broadly be broken down into the following categories
 * Creation inks
+
     The foundation ink. When a user views a creation spell ink, then an unkeyed (and therefore uncastable) spell ink, then a key, it allows them to see what the keyed version of the spell should look like. This allows inkers to generate spells. The caveat is that spells require certain levels of inherent to view the keyed spell. Creation spells tend to live in tomes, as they are not used very often
 * Memory aides
-    Memory aides are argumably the most important type of ink, because adding other kinds of inks to your body causes you to lose your memory. Heavy spell casters often require memory aides to remember things such as their past, and memory aides tend to make up about half of the spells a given user has access to. 
+
+    Memory aides are arguably the most important type of ink, because adding other kinds of inks to your body causes you to lose your memory. Heavy spell casters often require memory aides to remember things such as their past, and memory aides tend to make up about half of the spells a given user has access to. 
 * Elemental
+
     Elemental spells harness specific elements and allow users to use them. For example, a fire spell can create fire, an air spell can create wind, a water spell can create water. The specific mechanics of each spell are required
 * Body enhancement
+
     Channels magic at higher than normal quantities into various parts of the body. Can allow the user to run very fast or lift heavy things. Can cause serious harm to the body if used for long periods of times, or in to great of a quantity
