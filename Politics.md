@@ -28,6 +28,30 @@ A Conservative group led the recent Revolution, and required stricter adherence 
 
 ## Liberals
 
+The Liberals base most of their faith on the writings of [[Prophet 2|P2]], who was a young man at the time RL came to the country. Additionally, many Liberal practice predate RL's visit. Because of the incorporation of older elements, Liberals tend to be more accepting of other peoples. Additionally, Liberals allow minimal usage of Ink as needed (they don not view Ink as inherently evil, rather view certain usages of it as evil)
+
+At the time of the revolution, most Liberals were stamped out, however several Liberal practices were not outlawed. 
+
+### Liberal Structure
+
+Liberals had a more coherent and consistent structure. One such practice was having a single holy man (called a Leader) who was in charge of the interpretation of religious doctrine across vast swaths of land. 
+
 ## The Empty 10
 
 The Empty 10 was a period just after RL visited where there exists no record of The Faith, or RL's existence. The more paranoid adherents of The Faith attribute this blank period as a systemic destruction of religious texts, while others attribute it to a clerical error or happenstance. 
+
+# Government
+
+The government exists as a Theocracy. The [[Emperor (E)|E]] is the ultimate religious and political leader. He has a structure beneath him. Directly beneath him he has two different groups: The Cabal and The Council
+
+## The Cabal
+The Cabal is made up of military leaders from the days of the Revolution, and only those people. No new members of the Cabal will ever be added, so as the revolutionaries die the Cabal shrinks. Strictly speaking, it is the second most powerful body in the government as members supersede all other aspects of the government, but in practice the Cabal defers to the Council on religious matters. Most of the Cabal was killed in a battle just after the Revolution with a final stronghold of the government, and only a few of the Cabal closest to the Emperor remain. 
+
+### The Cabal Forces
+The army of the country are called the Cabal Forces, and are directly under the Cabal. 
+
+## The Council
+The Council is the first attempt at a structured and hierarchical clergy for The Faith. It took the Liberal hierarchy, expanded it across the entire country, and added a group on top (The Council) which provided the religious doxology across the entire country. The Council is always made up of 3 members, who each are required to deal with interpreting based on a single Tenant (for example, one council member is required to ensure that everyone follows the tenant "Do only good"). Religious decisions are decided in coalition with the Council and the Emperor. 
+
+### The Council Forces
+The Council is allowed to maintain a small armed force in pursuit of the faith, and it is regarded as highly covert and skilled.
