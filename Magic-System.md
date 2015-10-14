@@ -19,7 +19,7 @@ Inks require a person to look at a "key" ink, and then a "spell" ink. The key an
 
 ### Creating inks
 
-Inks are created by blending some blood from the magic user and iron based inks and placing them on the body, like a traditional tattoo. Alternatively, spells can live on leather, which is bound together and called tomes. The leather is however very expensive, as the spell must be keyed on a living creature with the proper magic levels, and are a luxury that is expensive. 
+Inks are created by blending some blood from the magic user and iron based inks and placing them on the body, like a traditional tattoo. Alternatively, spells can live on leather, which is bound together and called tomes. The leather is however very expensive, as the spell must be keyed on a living creature with the proper magic levels, and are a luxury that is expensive. Creating inks is what causes the loss of memory. 
 
 ### Types of ink
 
