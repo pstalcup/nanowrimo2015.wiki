@@ -1,6 +1,8 @@
 #Summary
 This wiki is a place for collecting information about the book that I intend to write for NANOWRIMO 2015.
 
+[[Plot Outline]]
+
 #General Information
 * [[Magic System]]
 * [[Politics]]
