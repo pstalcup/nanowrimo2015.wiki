@@ -36,3 +36,6 @@ Ink can broadly be broken down into the following categories
 * Body enhancement
 
     Channels magic at higher than normal quantities into various parts of the body. Can allow the user to run very fast or lift heavy things. Can cause serious harm to the body if used for long periods of times, or in to great of a quantity
+
+# History
+There is a great social stigma against using inks, to the point where many ceremonies are done shirtless to ensure that the person participating has no tattoos. In the past, the ramifications and logic behind magic were more understood as it was more pervasive. However, before the major religions were started, there was a civil war where ink users drew enormous amounts of blood. The group the won the war was led by a dictator who hated ink, and won the war out of cunning. This led to a unanimous banning of ink, punishable by death, causing the mass forgetting of vast swaths of ink, leaving only around a few of the most innocuous and more useful inks, including the ability to craft identification and memory inks. 
