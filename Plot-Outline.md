@@ -5,4 +5,6 @@
 * MC goes to the tavern, and hears a story when soldiers attack. MC warns M, who fights back. M then invites MC to join him on his quest, and they both leave the tavern in flames. 
 * M reveals that he is putting together a resistance, and agrees to take MC to [[R1]], his former teacher. M begins to teach MC the basics of ink
 * M and MC travel to the town where M last saw R1, and they meet [[R2]], a religous bigot and zealot. M argues with him, and the two of them leave. M tells MC to move on, and M doubles back to talk to R2. 
-* MC runs into C1
+* MC runs into [[C1]] leading a small group of troops, and is about to be capture when M comes to his rescue. 
+* M and MC finally arrive in M home town. M tells MC to wait here until he finds R1. Shortly thereafter, M is captured by the townspeople and murdered "for crimes against humanity".
+# Act 2
