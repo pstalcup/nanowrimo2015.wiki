@@ -3,3 +3,6 @@
 * MC passes his time in the evenings getting drunk at the local tavern. He is well known amongst the workers for his generous wallet when it comes to buying drinks. A newcomer comes to town, and entertains the locals with stories of the rebellion that put the current government in place. He shocks everyone by speaking negatively of the emperor [[E]], who is revered for his just actions and level headed ruling. 
 * MC tells his brother about the new visitor, of whom B is wary. B warns MC not to affiliate himself with someone who will so willingly and openly talk against the government, who are known for being harsh with detractors. 
 * MC goes to the tavern, and hears a story when soldiers attack. MC warns M, who fights back. M then invites MC to join him on his quest, and they both leave the tavern in flames. 
+* M reveals that he is putting together a resistance, and agrees to take MC to [[R1]], his former teacher. M begins to teach MC the basics of ink
+* M and MC travel to the town where M last saw R1, and they meet [[R2]], a religous bigot and zealot. M argues with him, and the two of them leave. M tells MC to move on, and M doubles back to talk to R2. 
+* MC runs into C1
