@@ -8,4 +8,10 @@
 * MC runs into [[C1]] leading a small group of troops, and is about to be capture when M comes to his rescue. 
 * M and MC finally arrive in M home town. M tells MC to wait here until he finds R1. Shortly thereafter, M is captured by the townspeople and murdered "for crimes against humanity".
 
-##Act 2 (2 years later)
+##Act 2
+* 2 weeks after execution of Mentor, MC is begging on the street. He doesn't know what to do until [[R1]] finds him. 
+* R1 shows MC the piece of skin he cut from the dead body of M, and agrees to teach him. 
+* The two of them move out of town and begin learning
+* R1 gives MC the skin and shows him how to use it to read things that M wrote. 
+* R1 leaves MC to train on his own for a year.
+* MC begins to get food from a local girl. 
